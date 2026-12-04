@@ -1,0 +1,1 @@
+<?php echo "The admin folder is working!"; ?>
