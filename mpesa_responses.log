@@ -1,0 +1,20 @@
+{
+    "Body": {
+        "stkCallback": {
+            "MerchantRequestID": "12345",
+            "CheckoutRequestID": "ws_CO_10022026095046860745352917",
+            "ResultCode": 0,
+            "ResultDesc": "The service request is processed successfully."
+        }
+    }
+}
+{
+    "Body": {
+        "stkCallback": {
+            "MerchantRequestID": "12345",
+            "CheckoutRequestID": "ws_CO_10022026094723297745352917",
+            "ResultCode": 0,
+            "ResultDesc": "The service request is processed successfully."
+        }
+    }
+}
